@@ -1,9 +1,9 @@
 ---
 name: github
 description: "Use for GitHub repositories; planning, editing, testing or preparing upstream contributions to repositories the user does not own or maintain; pull requests, reviews, merge policies and CODEOWNERS; branches and protection rules; issues, labels, milestones, templates and Projects; GitHub Actions workflows, events, jobs, runners, permissions, tokens, matrices, contexts, caching, artifacts and reusable workflows; gh CLI issue, PR, workflow, run, release and API commands; commit-email privacy or GH007; and .github files or workflow errors. Route core Git mechanics to the git skill."
-license: Apache-2.0
+license: MIT OR Apache-2.0
 metadata:
-  last-updated: "2026-11-16"
+  last-updated: "2026-12-28"
 ---
 
 # Context Router
